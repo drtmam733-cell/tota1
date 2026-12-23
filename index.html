@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tota's Little World 💜</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff0f7;
+    color: #704477;
+}
+
+/* شاشة البداية */
+
+#entrance {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+
+    background: linear-gradient(135deg,#f8c9df,#c9b9ed);
+
+    transition: 1s;
+}
+
+#entrance h1 {
+    font-size: clamp(30px,8vw,55px);
+    color: #804a91;
+}
+
+#entrance p {
+    line-height: 2;
+    font-size: 18px;
+}
+
+#enterBtn {
+    border: none;
+    border-radius: 30px;
+    padding: 15px 30px;
+    background: white;
+    color: #874c98;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* الصفحة الرئيسية */
+
+#mainRoom {
+    display: none;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.header {
+    text-align: center;
+    padding: 15px;
+}
+
+.header h1 {
+    margin: 5px;
+    color: #914f9d;
+}
+
+.header p {
+    color: #9975a0;
+}
+
+/* صورة الأوضة */
+
+.room-image {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+
+    background-image: url("room.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f8d9eb;
+
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #a96d9b33;
+}
+
+/* الأزرار */
+
+.section-title {
+    text-align: center;
+    margin: 25px 0 15px;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+
+    max-width: 1000px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+
+.room-button {
+    border: 2px solid #f0d3ed;
+    border-radius: 18px;
+
+    background: white;
+    color: #784b83;
+
+    padding: 15px 5px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    min-height: 85px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px #9e6b9c18;
+
+    transition: .2s;
+}
+
+.room-button span {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.room-button:active {
+    transform: scale(.94);
+    background: #fce5f4;
+}
+
+
+
+/* عالم توتا البناتي المتحرك ✨ */
+body {
+    background: linear-gradient(-45deg, #fff0f7, #f8e6ff, #fff5df, #fce2f0);
+    background-size: 400% 400%;
+    animation: dreamyPage 18s ease infinite;
+}
+@keyframes dreamyPage { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.header h1 { animation: softGlow 3s ease-in-out infinite; }
+@keyframes softGlow { 0%,100% { text-shadow: 0 0 0 #f7c9e5; } 50% { text-shadow: 0 0 16px #efb5dd; } }
+.room-button { position: relative; overflow: hidden; animation: buttonBob 4s ease-in-out infinite; }
+.room-button:nth-child(even) { animation-delay: .7s; }
+.room-button:hover { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 12px 24px #c47dbb35; }
+@keyframes buttonBob { 0%,100% { translate: 0 0; } 50% { translate: 0 -3px; } }
+.room-button span { animation: iconDance 3s ease-in-out infinite; }
+@keyframes iconDance { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(5deg); } }
+.room-image { animation: roomDream 7s ease-in-out infinite; }
+@keyframes roomDream { 0%,100% { box-shadow: 0 5px 20px #a96d9b33; } 50% { box-shadow: 0 8px 35px #d78acb66; } }
+
+/* مغامرة رابونزل والفوانيس */
+#rapunzelScreen { position:fixed; inset:0; z-index:100; display:none; overflow:hidden; align-items:center; justify-content:center; padding:20px; color:#fff8e9; text-align:center; background:radial-gradient(ellipse at 50% 80%,#60417f 0%,#30234f 48%,#171b3c 100%); }
+#rapunzelScreen.show { display:flex; }
+.rapunzel-sky { position:absolute; inset:0; overflow:hidden; background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#f8dca0 1px,transparent 1.5px); background-size:87px 87px,137px 137px; background-position:0 0,35px 50px; animation:starDrift 35s linear infinite; }
+@keyframes starDrift { to { background-position:0 -400px,35px -550px; } }
+.rapunzel-content { position:relative; z-index:2; width:min(760px,100%); padding:28px 18px 22px; border:1px solid #ffe7b766; border-radius:30px; background:linear-gradient(160deg,#fff4e51c,#d8b8ff16); box-shadow:0 0 50px #f4c86b22; backdrop-filter:blur(5px); }
+.rapunzel-princess { font-size:clamp(55px,12vw,90px); display:block; filter:drop-shadow(0 0 18px #ffcf76); animation:princessFloat 3s ease-in-out infinite; }
+@keyframes princessFloat { 0%,100% { transform:translateY(0) rotate(-3deg); } 50% { transform:translateY(-10px) rotate(3deg); } }
+.rapunzel-content h2 { color:#ffe6a8; font-size:clamp(27px,6vw,42px); margin:7px 0 8px; text-shadow:0 0 18px #ffcf76aa; }
+.rapunzel-content p { line-height:1.9; color:#fff1df; margin:8px auto 18px; }
+.rapunzel-launch { border:0; border-radius:30px; padding:13px 25px; background:linear-gradient(135deg,#ffe4a0,#e9b6e9); color:#573b69; font-weight:bold; font-size:16px; cursor:pointer; box-shadow:0 5px 20px #f6d58c44; }
+.rapunzel-name { min-height:70px; margin:18px 0 6px; display:flex; justify-content:center; align-items:center; gap:clamp(5px,2vw,16px); direction:ltr; opacity:0; transform:translateY(18px) scale(.8); transition:1.2s ease; }
+.rapunzel-name.show { opacity:1; transform:translateY(0) scale(1); }
+.rapunzel-name span { font-family:Georgia,serif; font-size:clamp(42px,10vw,72px); font-weight:bold; letter-spacing:5px; color:#ffe6a8; text-shadow:0 0 10px #ffd36c,0 0 28px #ffbd5c; }
+.sky-lantern { position:absolute; bottom:-90px; z-index:1; font-size:30px; opacity:0; filter:drop-shadow(0 0 12px #ffcb70); pointer-events:none; }
+.sky-lantern.fly { animation:lanternRise var(--duration,7s) ease-in forwards; }
+@keyframes lanternRise { 0% { transform:translate(0,0) scale(.65) rotate(-8deg); opacity:0; } 12% { opacity:1; } 72% { opacity:1; } 100% { transform:translate(var(--drift,30px),-115vh) scale(1.25) rotate(12deg); opacity:0; } }
+.rapunzel-braid { position:absolute; right:4%; bottom:-25px; font-size:clamp(28px,5vw,48px); opacity:.75; transform:rotate(-25deg); filter:drop-shadow(0 0 12px #f5c86d); }
+.rapunzel-close { margin-top:16px; border:1px solid #ffe6a888; border-radius:25px; padding:10px 23px; color:#fff4df; background:#ffffff18; cursor:pointer; font:inherit; }
+/* ريمي الطباخ أسفل الصفحة */
+.remy-footer { max-width:1000px; margin:5px auto 25px; padding:14px 18px; text-align:center; color:#91669a; border-radius:22px; background:#ffffff9c; box-shadow:0 6px 22px #b77caf20; }
+.remy-footer .remy { display:inline-block; font-size:36px; animation:remyWiggle 2.8s ease-in-out infinite; }
+@keyframes remyWiggle { 0%,100% { transform:rotate(-8deg) translateY(0); } 50% { transform:rotate(8deg) translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; } }
+
+/* صندوق المفاجآت الصغيرة 🎁 */
+#giftBoxScreen {
+    position: fixed; inset: 0; z-index: 65; display: none;
+    align-items: center; justify-content: center; padding: 18px;
+    background: linear-gradient(145deg, #382342dd, #7b568dcc);
+    backdrop-filter: blur(5px);
+}
+#giftBoxScreen.show { display: flex; }
+.gift-box-card {
+    width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto;
+    padding: 26px 20px; border-radius: 28px; text-align: center;
+    background: linear-gradient(150deg, #fffaff, #f7e5f5 65%, #fff0f5);
+    box-shadow: 0 18px 60px #1c102b66; animation: pop .35s ease;
+}
+.gift-box-card h2 { margin: 0 0 8px; color: #89549b; }
+.gift-box-intro { margin: 0 auto 20px; line-height: 1.9; color: #896d91; }
+.gift-surprises-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.gift-surprise {
+    border: 1px solid #efd9ef; border-radius: 18px; padding: 16px 12px;
+    background: #ffffffc9; color: #704477; cursor: pointer; text-align: center;
+    font: inherit; transition: transform .2s, box-shadow .2s;
+}
+.gift-surprise:hover { transform: translateY(-3px); box-shadow: 0 8px 20px #9d70a322; }
+.gift-surprise .gift-icon { display: block; font-size: 29px; margin-bottom: 7px; }
+.gift-surprise strong { display: block; margin-bottom: 5px; }
+.gift-surprise small { display: block; line-height: 1.6; color: #987da0; }
+.gift-box-close {
+    border: 0; border-radius: 25px; padding: 12px 28px; margin-top: 20px;
+    background: #a66ab4; color: white; font-size: 16px; cursor: pointer;
+}
+@media (max-width: 420px) {
+    .gift-surprises-grid { grid-template-columns: 1fr; }
+    .gift-box-card { padding: 23px 15px; }
+}
+/* عارض مفاجآت توتا: فيديو وصورة */
+#giftMediaViewer {
+    position: fixed; inset: 0; z-index: 90; display: none;
+    align-items: center; justify-content: center; padding: 18px;
+    background: #21152beF; backdrop-filter: blur(7px);
+}
+#giftMediaViewer.show { display: flex; }
+.gift-media-card {
+    width: 100%; max-width: 760px; max-height: 92vh; overflow: auto;
+    padding: 16px; border-radius: 22px; text-align: center;
+    background: #fff8ff; box-shadow: 0 18px 60px #0008;
+}
+.gift-media-card img, .gift-media-card video {
+    display: block; width: 100%; max-height: 70vh; object-fit: contain;
+    border-radius: 14px; background: #160f19;
+}
+.gift-media-close {
+    margin-top: 13px; border: 0; border-radius: 22px; padding: 10px 24px;
+    color: white; background: #a66ab4; font: inherit; cursor: pointer;
+}
+
+/* نافذة الذكريات */
+
+#message {
+    position: fixed;
+    inset: 0;
+
+    z-index: 20;
+
+    background: #321c3d99;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+#message.show {
+    display: flex;
+}
+
+.message-card {
+    background: linear-gradient(145deg,#fff7fc,#f0dafa);
+
+    color: #70447c;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 30px 22px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 50px #24102c55;
+
+    animation: pop .35s ease;
+}
+
+.message-card h2 {
+    margin-top: 0;
+}
+
+.message-card p {
+    line-height: 2;
+    font-size: 17px;
+}
+
+#closeBtn {
+    border: none;
+    background: #a66ab4;
+    color: white;
+
+    border-radius: 25px;
+
+    padding: 12px 30px;
+
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* حركة ظهور النوافذ */
+
+@keyframes pop {
+    from {
+        transform: scale(.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* رسالة من القلب */
+#message .message-card.letter-mode {
+    max-width: 520px; max-height: 88vh; overflow-y: auto; padding: 30px 26px;
+    background: linear-gradient(155deg, #fffafd, #f7e8fb 58%, #fcecf4);
+    border: 1px solid #ffffff; box-shadow: 0 18px 60px #24102c66;
+}
+#message .message-card.letter-mode h2 { font-size: 25px; margin-bottom: 18px; }
+#message .message-card.letter-mode p { white-space: pre-line; text-align: right; line-height: 2.05; font-size: 16px; }
+.heart-letter-button span { animation: letterFloat 2s ease-in-out infinite; }
+@keyframes letterFloat { 0%, 100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-5px) rotate(5deg); } }
+
+/* شاشة مكالمات المنبه */
+
+#alarmScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+
+    background: linear-gradient(160deg,#35234b,#865b9e);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+#alarmScreen.show {
+    display: flex;
+}
+
+.alarm-card {
+    width: 100%;
+    max-width: 380px;
+
+    padding: 35px 22px;
+
+    border-radius: 30px;
+
+    background: #ffffff18;
+    border: 1px solid #ffffff35;
+
+    backdrop-filter: blur(10px);
+
+    animation: pop .4s ease;
+}
+
+.alarm-icon {
+    font-size: 75px;
+    margin-bottom: 20px;
+
+    animation: ring .7s infinite;
+}
+
+.alarm-card h2 {
+    font-size: 27px;
+    margin: 10px 0;
+}.alarm-card p {
+    font-size: 18px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.alarm-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffe39b;
+    margin: 15px;
+}
+
+.alarm-action {
+    border: none;
+    border-radius: 30px;
+
+    padding: 15px 25px;
+    margin-top: 20px;
+
+    width: 100%;
+
+    background: #fff;
+    color: #704477;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.alarm-action:active {
+    transform: scale(.95);
+    background: #ffe5f5;
+}
+
+/* اهتزاز أيقونة المكالمة */
+
+@keyframes ring {
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(12deg);
+    }
+
+    75% {
+        transform: rotate(-12deg);
+    }
+}
+
+/* الموبايل */
+
+@media (max-width: 600px) {
+
+    #mainRoom {
+        padding: 10px;
+    }
+
+    .buttons-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .room-button {
+        min-height: 90px;
+        font-size: 16px;
+    }
+
+    .room-image {
+        border-radius: 12px;
+    }
+
+}
+
+/* شاشة الموبايل والشات */
+
+#phoneScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    background: #251b2cbb;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+#phoneScreen.show {
+    display: flex;
+}
+
+.phone {
+    width: 100%;
+    max-width: 380px;
+    height: min(700px, 90vh);
+    background: #e9e3dc;
+    border: 8px solid #29232e;
+    border-radius: 35px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 50px #0008;
+    animation: pop .4s ease;
+}
+
+.phone-header {
+    background: #075e54;
+    color: white;
+    padding: 18px 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.phone-avatar {
+    width: 42px;
+    height: 42px;
+    background: #f5c5e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.phone-contact {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.phone-status {
+    font-size: 12px;
+    opacity: .8;
+    margin-top: 4px;
+}
+
+.chat-area {
+    flex: 1;
+    padding: 15px 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #e9e3dc;
+}
+
+.chat-date {
+    background: #fff4d6;
+    color: #786c5c;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    align-self: center;
+}
+
+.chat-message {
+    max-width: 85%;
+    padding: 10px 13px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #303030;
+    box-shadow: 0 1px 2px #0002;
+    animation: pop .3s ease;
+}
+
+.chat-message.her {
+    background: white;
+    align-self: flex-start;
+    border-top-right-radius: 2px;
+}
+
+.chat-message.me {
+    background: #d9fdd3;
+    align-self: flex-end;
+    border-top-left-radius: 2px;
+}
+
+.chat-time {
+    display: block;
+    font-size: 10px;
+    color: #888;
+    text-align: left;
+    margin-top: 4px;
+}
+
+.phone-footer {
+    background: #f7f4f0;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.chat-next {
+    border: none;
+    border-radius: 25px;
+    padding: 13px;
+    background: #a66ab4;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.chat-close {
+    border: none;
+    background: transparent;
+    color: #80578a;
+    padding: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+/* شاشة المراية 🪞 */
+#mirrorScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    overflow-y: auto;
+    background: linear-gradient(145deg, #392344ee, #9b6ca9ee);
+}
+#mirrorScreen.show { display: flex; }
+.mirror-card {
+    width: 100%;
+    max-width: 430px;
+    max-height: 94vh;
+    overflow-y: auto;
+    padding: 22px 18px;
+    border-radius: 28px;
+    text-align: center;
+    color: #754b80;
+    background: linear-gradient(145deg, #fffaff, #f4dff2);
+    box-shadow: 0 18px 55px #160b2080;
+    animation: pop .4s ease;
+}
+.mirror-card h2 { margin: 4px 0 12px; color: #92569e; }
+.mirror-card p { font-size: 16px; line-height: 1.9; white-space: pre-line; }
+.mirror-frame {
+    width: min(100%, 310px);
+    height: 350px;
+    margin: 15px auto;
+    padding: 9px;
+    border-radius: 48% 48% 25px 25px;
+    background: linear-gradient(135deg, #f7d5ed, #b98acb, #f9e8f5);
+    box-shadow: inset 0 0 0 3px #ffffffaa, 0 8px 22px #9b6ca955;
+}
+.mirror-photo-wrap {
+    width: 100%; height: 100%; overflow: hidden;
+    border-radius: 48% 48% 18px 18px;
+    background: #ead9eb;
+}
+.mirror-photo {
+    width: 100%; height: 100%; object-fit: cover; object-position: center 35%;
+    filter: blur(8px) brightness(.88);
+    transform: scale(1.06);
+    transition: filter 1.3s ease, transform 1.3s ease;
+}
+#mirrorScreen.revealed .mirror-photo {
+    filter: blur(0) brightness(1);
+    transform: scale(1);
+}
+.mirror-reveal-text {
+    display: none;
+    margin: 12px 0;
+    color: #8c4d9b;
+    font-size: 24px;
+    font-weight: bold;
+    animation: pop .5s ease;
+}
+#mirrorScreen.revealed .mirror-reveal-text { display: block; }
+.mirror-compliment { display: none; }
+#mirrorScreen.revealed .mirror-compliment { display: block; animation: pop .7s ease; }
+.mirror-action {
+    width: 100%; max-width: 290px; border: 0; border-radius: 28px;
+    padding: 14px 20px; margin-top: 8px; cursor: pointer;
+    color: white; background: #a66ab4; font-size: 16px; font-weight: bold;
+}
+.mirror-close { background: #876092; }
+
+
+/* إضافات السرير والكافيه */
+#bedScreen,#cafeScreen{position:fixed;inset:0;z-index:80;display:none;justify-content:center;align-items:center;padding:16px;overflow:auto;background:linear-gradient(145deg,#30203eee,#966ba8ee)}
+#bedScreen.show,#cafeScreen.show{display:flex}
+.extra-card{width:100%;max-width:460px;max-height:94vh;overflow:auto;text-align:center;padding:22px 18px;border-radius:28px;background:linear-gradient(145deg,#fffaff,#f3def4);color:#704477;box-shadow:0 18px 55px #160b2080}
+.extra-card h2{color:#91559c}.extra-card p{line-height:1.9}
+.extra-btn{border:0;border-radius:25px;padding:13px 20px;margin:7px;background:#a66ab4;color:white;font-weight:bold;font-size:16px;cursor:pointer}
+.extra-btn.secondary{background:#876092}
+.bed-scene{position:relative;height:220px;max-width:340px;margin:15px auto;background:linear-gradient(#e9dafa,#f9e8f3 65%,#d8b8d9);border-radius:22px;overflow:hidden}
+.bed-head{position:absolute;left:8%;right:8%;bottom:35px;height:135px;border:8px solid #b77eae;border-bottom:0;border-radius:30px 30px 0 0;background:#e9cce5}
+.bed-mattress{position:absolute;left:5%;right:5%;bottom:18px;height:70px;border-radius:24px;background:#fff8fd}
+.bed-pillow{position:absolute;bottom:78px;left:17%;width:105px;height:55px;border-radius:22px;background:#fff;transform:rotate(-5deg)}
+.bed-blanket{position:absolute;left:8%;right:8%;bottom:26px;height:105px;border-radius:45% 45% 18px 18px;background:linear-gradient(145deg,#b78bd0,#e5b9df 55%,#aa7dc5);transition:transform .5s}
+#bedScreen.tucked .bed-blanket{transform:translateY(-35px) scale(1.04)}
+#bedScreen.wakeup .bed-blanket{transform:translateY(32px)}
+/* استعادة تصميم السرير الأصلي وحركات البطانية */
+#bedScreen{z-index:80}
+.bed-card{width:100%;max-width:440px;max-height:95vh;overflow-y:auto;text-align:center;padding:22px 18px;border-radius:28px;background:linear-gradient(145deg,#fffaff,#f3def4);color:#704477;box-shadow:0 18px 55px #160b2080;animation:pop .4s ease}
+.bed-card h2{margin:2px 0 8px;color:#91559c}
+.bed-card p{font-size:16px;line-height:1.9;white-space:pre-line}
+.bed-scene{position:relative;width:100%;max-width:340px;height:230px;margin:18px auto 12px;overflow:hidden;border-radius:22px;background:linear-gradient(#e9dafa,#f9e8f3 65%,#d8b8d9);box-shadow:inset 0 -8px 18px #8c609322}
+.bed-headboard{position:absolute;left:8%;right:8%;bottom:35px;height:135px;border:8px solid #b77eae;border-bottom:0;border-radius:30px 30px 0 0;background:linear-gradient(90deg,#d7a8cc,#f4d9ec,#d7a8cc)}
+.bed-mattress{position:absolute;left:5%;right:5%;bottom:19px;height:75px;border-radius:24px;background:#fff8fd;box-shadow:0 8px 0 #c18bb8}
+.bed-pillow{position:absolute;bottom:80px;left:17%;width:105px;height:58px;border-radius:22px;background:linear-gradient(135deg,#fff,#f2d9f0);transform:rotate(-5deg);box-shadow:0 3px 8px #8e5c8c33}
+.bed-blanket{position:absolute;left:8%;right:8%;bottom:27px;height:108px;border-radius:45% 45% 18px 18px;background:linear-gradient(145deg,#b78bd0,#e5b9df 55%,#aa7dc5);box-shadow:inset 0 8px 15px #fff6,0 5px 9px #75447744;transform:translateY(0);transition:transform .55s ease}
+.bed-blanket:before{content:'💤';position:absolute;top:25px;left:46%;font-size:28px;opacity:.8}
+.bed-blanket:after{content:'';position:absolute;top:0;left:15%;width:3px;height:100%;background:#ffffff44;transform:rotate(8deg)}
+#bedScreen.tucked .bed-blanket{transform:translateY(-42px) scale(1.04) rotate(-2deg)}
+#bedScreen.wakeup .bed-blanket{transform:translateY(34px) rotate(2deg)}
+.bed-dialogue{min-height:92px;padding:12px;border-radius:18px;background:#fff;color:#795184;box-shadow:0 3px 12px #a66ab422}
+.bed-speaker{font-weight:bold;color:#a05eaa;margin-bottom:5px}
+.bed-action{width:100%;max-width:290px;border:0;border-radius:28px;padding:14px 20px;margin-top:12px;cursor:pointer;color:white;background:#a66ab4;font-size:16px;font-weight:bold}
+.bed-close{background:#876092}
+@media(max-width:400px){.bed-scene{height:205px}.bed-card{padding:18px 13px}}
+
+.cafe-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
+.cafe-pics img{width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid white;box-shadow:0 4px 14px #70447722}
+.cafe-label{font-weight:bold;margin-top:5px}
+.cafe-hidden{display:none!important}
+#cafeTimer{font-size:48px;font-weight:bold;direction:ltr;color:#92569e;margin:12px}
+@media(max-width:380px){.cafe-pics img{height:175px}}
+
+</style>
+</head>
+
+<body>
+
+<!-- شاشة الترحيب -->
+
+<div id="entrance">
+
+    <div style="font-size:75px">🚪</div>
+
+    <h1>Tota's Little World</h1>
+
+    <p>
+        أهلا يا توتا ❤️
+        <br>
+        عالم صغير معمول مخصوص ليكي
+        <br>
+        وفيه حكايات كتير مستنياكي ✨
+    </p>
+
+    <button id="enterBtn" onclick="enterRoom()">
+        ادخلي عالمك 💜
+    </button>
+
+</div>
+
+
+<!-- الأوضة -->
+
+<div id="mainRoom">
+
+    <div class="header">
+
+        <h1>💜 Welcome to Tota's Room</h1>
+
+        <p>اختاري أي حاجة واكتشفي الحكاية اللي وراها ✨</p>
+
+    </div>
+
+
+    <div class="room-image"></div>
+
+
+    <h3 class="section-title">
+        ✨ اكتشفي مفاجآت أوضتك ✨
+    </h3>
+
+
+    <div class="buttons-grid">
+
+        <button class="room-button" onclick="startAlarm()">
+            <span>⏰</span>
+            المنبه
+        </button>
+
+        <button class="room-button" onclick="openBed()">
+            <span>🛏️</span>
+            السرير
+        </button>
+
+        <button class="room-button" onclick="openMirror()">
+            <span>🪞</span>
+            مرايا
+        </button>
+
+        <button class="room-button" onclick="openCafe()">
+            <span>☕</span>
+            شاي
+        </button>
+
+        <button class="room-button" onclick="openPhone()">
+            <span>📱</span>
+            الموبايل
+        </button>
+
+        <button class="room-button" onclick="openGiftBox()">
+            <span>🎁</span>
+            هدية
+        </button>
+
+        <button class="room-button rapunzel-room-button" onclick="openRapunzel()">
+            <span>👸🏻</span>
+            كرتوني المفضل
+        </button>
+
+        <button class="room-button heart-letter-button" onclick="openHeartLetter()">
+            <span>💌</span>
+            رسالة من القلب
+        </button>
+
+    </div>
+
+    <div class="remy-footer">
+        <span class="remy">🐀👨🏻‍🍳</span>
+        <div><strong>ريمي الشيف الصغير بيقولك:</strong> خلي يومك دايمًا مليان حاجات حلوة يا توتا! 🍓💗</div>
+        <div style="margin-top:8px;font-weight:700;letter-spacing:.4px;color:#a66ab0;">من لنجويني لماي بيست فريند 💗</div>
+    </div>
+
+</div>
+
+<!-- شاشة رابونزل والفوانيس -->
+<div id="rapunzelScreen">
+    <div class="rapunzel-sky"></div>
+    <div class="rapunzel-braid">🌼🌼🌼🌼🌼</div>
+    <div class="rapunzel-content">
+        <span class="rapunzel-princess">👸🏻</span>
+        <h2>✨ عالم رابونزل ✨</h2>
+        <p>كل فانوس بيطير شايل أمنية حلوة... والليلة دي كل الأنوار جاية علشانك يا توتا 💜</p>
+        <button class="rapunzel-launch" onclick="launchTotaLanterns()">يلا نطير الفوانيس 🏮</button>
+        <div class="rapunzel-name" id="rapunzelName"><span>T</span><span>O</span><span>T</span><span>A</span></div>
+        <p id="rapunzelWish" style="opacity:0;transition:1s">كل النور ده قليل عليكي يا توتا 💛</p>
+        <button class="rapunzel-close" onclick="closeRapunzel()">نرجع للأوضة 💜</button>
+    </div>
+</div>
+
+
+<!-- شاشة المراية -->
+<div id="mirrorScreen">
+    <div class="mirror-card">
+        <h2>🪞 مراية توتا السحرية</h2>
+        <p id="mirrorIntro">علشان تشوفي شكلك، علشان واضح إن معندكوش مرايات في بيتكوا تشوفي بيها القرف الحقيقي 😂😭</p>
+        <div class="mirror-frame">
+            <div class="mirror-photo-wrap">
+                <img class="mirror-photo" src="tota.jpg" alt="Tota" onerror="this.style.display='none'; document.getElementById('mirrorMissing').style.display='block';">
+                <div id="mirrorMissing" style="display:none;padding:90px 12px 0;color:#704477;line-height:2;">حطي صورتها في نفس فولدر الموقع<br>وسميها tota.jpg 💜</div>
+            </div>
+        </div>
+        <button class="mirror-action" id="mirrorRevealBtn" onclick="revealMirror()">قربي من المرايا 🪞</button>
+        <div class="mirror-reveal-text">إيه دهههههه؟! 😳❤️</div>
+        <p class="mirror-compliment">هو إيه الجمال ده بس؟! 😭❤️<br>إنتِ بجد من أجمل البنات، ومش بس من بره، ده من جوه كمان. قلبك وروحك وشخصيتك وكل التفاصيل الحلوة اللي فيكي أجمل من أي كلام.<br><br>بس الكلام ده مش بحب أقولهولك، علشان عارفك هتتكبري علينا 😂😂❤️</p>
+        <button class="mirror-action mirror-close" onclick="closeMirror()">نرجع للأوضة 💜</button>
+    </div>
+</div>
+
+<!-- شاشة الموبايل -->
+
+<div id="phoneScreen">
+
+    <div class="phone">
+
+        <div class="phone-header">
+
+            <div class="phone-avatar">👩🏻</div>
+
+            <div>
+                <div class="phone-contact">Tota 💜</div>
+                <div class="phone-status">online</div>
+            </div>
+
+        </div>
+
+        <div class="chat-area" id="chatArea">
+
+        </div>
+
+        <div class="phone-footer">
+
+            <button class="chat-next"
+                    id="chatNext"
+                    onclick="nextChat()">
+                اقلب الشات 💬
+            </button>
+
+            <button class="chat-close"
+                    onclick="closePhone()">
+                اقفل الموبايل 📱
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- نافذة الذكريات -->
+
+<div id="message">
+
+    <div class="message-card">
+
+        <h2 id="messageTitle"></h2>
+
+        <p id="messageText"></p>
+
+        <button id="closeBtn" onclick="closeMemory()">
+            نرجع للأوضة 💜
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- شاشة مكالمات المنبه -->
+
+<div id="alarmScreen">
+
+    <div class="alarm-card">
+
+        <div class="alarm-icon" id="alarmIcon">📞</div>
+
+        <h2 id="alarmTitle">مكالمة واردة</h2>
+
+        <div class="alarm-number" id="alarmNumber">
+            CALL 1
+        </div>
+
+        <p id="alarmText">
+            يا توتاااا ❤️
+            قومي بقى!
+            أنا برن عليكي 😂
+        </p>
+
+        <button class="alarm-action"
+                id="alarmButton"
+                onclick="nextAlarm()">
+            لسه نايمة 😴
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- معركة السرير والنوم - النسخة الأصلية بحركات البطانية -->
+<div id="bedScreen">
+  <div class="bed-card">
+    <h2>🛏️ معركة القيام من السرير</h2>
+    <p id="bedIntro">صباح الخير يا توتا... أو مساء الخير؟ إحنا مش عارفين 😂</p>
+    <div class="bed-scene" aria-label="سرير وبطانية">
+      <div class="bed-headboard"></div><div class="bed-mattress"></div>
+      <div class="bed-pillow"></div><div class="bed-blanket"></div>
+    </div>
+    <div class="bed-dialogue">
+      <div class="bed-speaker" id="bedSpeaker">أنا:</div>
+      <div id="bedText">توتاااا قومي يلاااا! 😂</div>
+    </div>
+    <button class="bed-action" id="bedNext" onclick="nextBedRound()">ردّي عليا 😂</button>
+    <button class="bed-action bed-close" onclick="closeBed()">نرجع للأوضة 💜</button>
+  </div>
+</div>
+
+<!-- كافيه المذاكرة -->
+<div id="cafeScreen"><div class="extra-card">
+<h2>☕ Our Little Study Café</h2>
+<p id="cafeNote">بعيدين عن بعض، بس بنبدأ المذاكرة سوا ❤️<br>كل واحد جهّز الشاي وصوّر مكتبه؟ 😂</p>
+<div class="cafe-pics">
+<div><img src="tota-tea.jpg" alt="Tota tea"><div class="cafe-label">Tota's Corner 💜</div></div>
+<div><img src="my-tea.jpg" alt="My tea"><div class="cafe-label">My Corner ❤️</div></div>
+</div>
+<button class="extra-btn" id="cafeStartBtn" onclick="startCafe()">نبدأ الكافيه؟ ☕</button>
+<div id="cafeTimerArea" class="cafe-hidden"><div id="cafeTimer">25:00</div></div>
+<button class="extra-btn cafe-hidden" id="cafeBreakBtn" onclick="cafeBreak()">استراحة خمس دقايق ☕</button>
+<button class="extra-btn secondary" onclick="closeCafe()">نرجع للأوضة 💜</button>
+</div></div>
+
+
+
+<!-- صندوق الهدايا والمفاجآت الصغيرة -->
+<div id="giftBoxScreen">
+    <div class="gift-box-card">
+        <div style="font-size:42px;margin-bottom:8px">🎀🎁💜</div>
+        <h2>حاجات صغيرة لتوتا</h2>
+        <p class="gift-box-intro">يمكن دي كلها حاجات بسيطة، بس حبيت أجمّعهالك هنا... علشان كل ما تفتكريها أو تشوفيها تتبسطي وتبتسمي. ❤️<br><br>دي مفاجآت صغيرة كنت عملتهالك قبل كده، وكل واحدة فيهم ليها ذكرى حلوة عندي. 🥹</p>
+        <div class="gift-surprises-grid">
+            <button class="gift-surprise" onclick="openGiftMedia('video')">
+                <span class="gift-icon">🎬</span><strong>فيديو ليكي</strong><small>مفاجأة صغيرة بالفيديو ❤️</small>
+            </button>
+            <button class="gift-surprise" onclick="window.open('https://aiskyla.com/gift/02b6477c-3a45-44cd-b8c8-b964c484c48f/-','_blank','noopener')">
+                <span class="gift-icon">🌐</span><strong>موقع صغير</strong><small>افتحي المفاجأة وشوفيها بنفسك 💜</small>
+            </button>
+            <button class="gift-surprise" onclick="openGiftMedia('photo')">
+                <span class="gift-icon">📸</span><strong>صورة وذكرى</strong><small>ذكرى حلوة من يوم الهدية 🥹</small>
+            </button>
+        </div>
+        <button class="gift-box-close" onclick="closeGiftBox()">نرجع للأوضة 💜</button>
+    </div>
+</div>
+
+<div id="giftMediaViewer" onclick="if(event.target===this) closeGiftMedia()">
+    <div class="gift-media-card">
+        <div id="giftMediaContent"></div>
+        <button class="gift-media-close" onclick="closeGiftMedia()">نرجع للمفاجآت 💜</button>
+    </div>
+</div>
+
+<script>
+
+
+/* معركة السرير 🛏️ - استعادة الحوارات والحركات الأصلية */
+let bedStep = 0;
+const bedDialogue = [
+  ['أنا:', 'توتاااا قومي يلاااا! 😂'],
+  ['توتا:', 'صحيت أهووو 😴'],
+  ['أنا:', 'يلا بقى اتأخرنا، قومي!'],
+  ['توتا:', 'معلش نص ساعة بس 🥺'],
+  ['أنا:', 'نص ساعة إيه؟ ده إحنا اتفقنا تقومي!'],
+  ['توتا:', 'طب ربع ساعة كمان 😭'],
+  ['أنا:', 'ربع ساعة كمان؟! يلا يا توتا!'],
+  ['توتا:', 'آخر مرة والله، خمس دقايق بس 🙈'],
+  ['أنا:', 'أنا فقدت الأمل خلاص... قومي بقى!'],
+  ['توتا:', 'خلاص خلاص صحيت... سيبني أغمض عيني ثانية 💤']
+];
+function openBed(){
+  bedStep=0;
+  const screen=document.getElementById('bedScreen');
+  screen.classList.remove('tucked','wakeup');
+  document.getElementById('bedIntro').textContent='صباح الخير يا توتا... أو مساء الخير؟ إحنا مش عارفين 😂';
+  document.getElementById('bedSpeaker').textContent=bedDialogue[0][0];
+  document.getElementById('bedText').textContent=bedDialogue[0][1];
+  document.getElementById('bedNext').textContent='ردّي عليا 😂';
+  document.getElementById('bedNext').onclick=nextBedRound;
+  screen.classList.add('show');
+}
+function nextBedRound(){
+  const screen=document.getElementById('bedScreen');
+  if(bedStep<bedDialogue.length-1){
+    bedStep++;
+    const [speaker,line]=bedDialogue[bedStep];
+    document.getElementById('bedSpeaker').textContent=speaker;
+    document.getElementById('bedText').textContent=line;
+    if(speaker==='توتا:'){
+      screen.classList.remove('wakeup');screen.classList.add('tucked');
+    }else{
+      screen.classList.remove('tucked');screen.classList.add('wakeup');
+    }
+    document.getElementById('bedNext').textContent=bedStep===bedDialogue.length-1?'شوف النتيجة 😂':'كمّل المعركة 😂';
+    return;
+  }
+  document.getElementById('bedSpeaker').textContent='النتيجة النهائية 🏆';
+  document.getElementById('bedText').textContent='أكتر اتنين بيناموا في الدنيا... إنتِ والكسل نفسه 😂😭\nأنا بدأت أشك إن البطانية عاملالك عمل!';
+  screen.classList.remove('tucked');screen.classList.add('wakeup');
+  document.getElementById('bedNext').textContent='نرجع للأوضة 💜';
+  document.getElementById('bedNext').onclick=closeBed;
+}
+function closeBed(){
+  document.getElementById('bedScreen').classList.remove('show','tucked','wakeup');
+  document.getElementById('bedNext').onclick=nextBedRound;
+}
+
+/* كافيه المذاكرة والتايمر السريع */
+let cafeInterval=null,cafeIsBreak=false,cafeSeconds=1500;
+function openCafe(){clearInterval(cafeInterval);cafeInterval=null;cafeIsBreak=false;cafeSeconds=1500;document.getElementById('cafeTimerArea').classList.add('cafe-hidden');document.getElementById('cafeBreakBtn').classList.add('cafe-hidden');document.getElementById('cafeStartBtn').classList.remove('cafe-hidden');document.getElementById('cafeStartBtn').textContent='نبدأ الكافيه؟ ☕';document.getElementById('cafeNote').innerHTML='بعيدين عن بعض، بس بنبدأ المذاكرة سوا ❤️<br>كل واحد جهّز الشاي وصوّر مكتبه؟ 😂';document.getElementById('cafeTimer').textContent='25:00';document.getElementById('cafeScreen').classList.add('show');}
+function startCafe(){document.getElementById('cafeStartBtn').classList.add('cafe-hidden');document.getElementById('cafeTimerArea').classList.remove('cafe-hidden');document.getElementById('cafeBreakBtn').classList.remove('cafe-hidden');document.getElementById('cafeNote').textContent='3... 2... 1... يلا بينااا 😂❤️';cafeIsBreak=false;cafeSeconds=1500;runCafeClock();}
+function runCafeClock(){clearInterval(cafeInterval);updateCafeClock();cafeInterval=setInterval(()=>{cafeSeconds=Math.max(0,cafeSeconds-30);updateCafeClock();},100);}
+function updateCafeClock(){document.getElementById('cafeTimer').textContent=String(Math.floor(cafeSeconds/60)).padStart(2,'0')+':'+String(cafeSeconds%60).padStart(2,'0');if(cafeSeconds===0){clearInterval(cafeInterval);cafeInterval=null;if(cafeIsBreak){document.getElementById('cafeNote').textContent='الاستراحة خلصت! يلا نرجع نذاكر 💪❤️';document.getElementById('cafeBreakBtn').textContent='نرجع نذاكر 💪';document.getElementById('cafeBreakBtn').onclick=resumeCafe;}else{document.getElementById('cafeNote').innerHTML='برافووو علينااا! خلصنا جلسة مذاكرة سوا 🎉❤️<br><br>عارفة؟ يمكن المسافات بينا كبيرة، وكل واحد فينا قاعد في مكان… بس حلو أوي إننا نقدر نبدأ ونكمل وننجز سوا، حتى وإحنا بعيد عن بعض. ☕💜<br><br>وجودك بيخلّي المذاكرة ألطف، وتشجيعك بيفرق معايا أكتر ما تتخيلي. كل مرة بتشجعيني فيها بحس إن الموضوع بقى أسهل، وإن عندي حد بيشاركني التعب والإنجاز، حتى لو من بعيد. ❤️<br><br>يمكن مش قاعدين على نفس الترابيزة، بس إحنا في نفس الفريق… ودي أحلى حاجة في كافيه المذاكرة بتاعنا. 🥹<br><br>شكرًا إنك بتشجعيني، ويارب نفضل دايمًا نشجع بعض ونفرح بنجاح بعض. فخورة بينا يا توتا! 🫶🏻✨';document.getElementById('cafeBreakBtn').classList.add('cafe-hidden');}}}
+function cafeBreak(){cafeIsBreak=true;cafeSeconds=300;document.getElementById('cafeNote').textContent='استراحة خمس دقايق ☕😂';document.getElementById('cafeBreakBtn').textContent='الاستراحة شغالة';runCafeClock();}
+function resumeCafe(){cafeIsBreak=false;cafeSeconds=1500;document.getElementById('cafeNote').textContent='يلا نرجع نركز! 💜';document.getElementById('cafeBreakBtn').textContent='استراحة خمس دقايق ☕';document.getElementById('cafeBreakBtn').onclick=cafeBreak;runCafeClock();}
+function closeCafe(){clearInterval(cafeInterval);cafeInterval=null;document.getElementById('cafeScreen').classList.remove('show');}
+
+/* الدخول للأوضة */
+
+
+function openGiftBox() {
+    document.getElementById("giftBoxScreen").classList.add("show");
+}
+function closeGiftBox() {
+    document.getElementById("giftBoxScreen").classList.remove("show");
+}
+function leaveGiftBox() {
+    closeGiftBox();
+}
+function openGiftMedia(type) {
+    const viewer = document.getElementById('giftMediaViewer');
+    const content = document.getElementById('giftMediaContent');
+    if (type === 'video') {
+        content.innerHTML = '<h3 style="color:#89549b;margin:4px 0 12px">فيديو ليكي ❤️</h3><video controls playsinline preload="metadata"><source src="tota-gift-video.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video>';
+    } else {
+        content.innerHTML = '<h3 style="color:#89549b;margin:4px 0 12px">ذكرى حلوة 🥹❤️</h3><img src="tota-gift-photo.jpg" alt="ذكرى الهدية لتوتا">';
+    }
+    viewer.classList.add('show');
+}
+function closeGiftMedia() {
+    const viewer = document.getElementById('giftMediaViewer');
+    const video = viewer.querySelector('video');
+    if (video) video.pause();
+    document.getElementById('giftMediaContent').innerHTML = '';
+    viewer.classList.remove('show');
+}
+
+function enterRoom() {
+
+    const entrance = document.getElementById("entrance");
+
+    entrance.style.opacity = "0";
+
+    setTimeout(function() {
+
+        entrance.style.display = "none";
+
+        document.getElementById("mainRoom").style.display = "block";
+
+    }, 1000);
+
+}
+
+
+
+
+/* المراية 🪞 */
+function openMirror() {
+    const screen = document.getElementById("mirrorScreen");
+    screen.classList.remove("revealed");
+    document.getElementById("mirrorRevealBtn").style.display = "inline-block";
+    document.getElementById("mirrorIntro").style.display = "block";
+    screen.classList.add("show");
+}
+
+function revealMirror() {
+    document.getElementById("mirrorScreen").classList.add("revealed");
+    document.getElementById("mirrorRevealBtn").style.display = "none";
+    document.getElementById("mirrorIntro").style.display = "none";
+}
+
+function closeMirror() {
+    document.getElementById("mirrorScreen").classList.remove("show", "revealed");
+}
+
+
+/* رابونزل والفوانيس اللي بتكتب اسم توتا 🏮 */
+let lanternTimer = null;
+function openRapunzel() {
+    document.getElementById('rapunzelScreen').classList.add('show');
+    document.getElementById('rapunzelName').classList.remove('show');
+    document.getElementById('rapunzelWish').style.opacity = '0';
+    document.querySelectorAll('.sky-lantern').forEach(el => el.remove());
+}
+function launchTotaLanterns() {
+    const screen = document.getElementById('rapunzelScreen');
+    document.querySelectorAll('.sky-lantern').forEach(el => el.remove());
+    const emojis = ['🏮','🕯️','🏮','✨','🏮','🕯️','🏮','✨','🏮','🏮','🕯️','🏮'];
+    emojis.forEach((symbol, i) => {
+        const lantern = document.createElement('span');
+        lantern.className = 'sky-lantern';
+        lantern.textContent = symbol;
+        lantern.style.left = (5 + Math.random() * 90) + '%';
+        lantern.style.setProperty('--duration', (5.5 + Math.random() * 4) + 's');
+        lantern.style.setProperty('--drift', ((Math.random() * 150) - 75) + 'px');
+        screen.appendChild(lantern);
+        setTimeout(() => lantern.classList.add('fly'), i * 230);
+    });
+    setTimeout(() => {
+        document.getElementById('rapunzelName').classList.add('show');
+        document.getElementById('rapunzelWish').style.opacity = '1';
+    }, 2500);
+}
+function closeRapunzel() {
+    document.getElementById('rapunzelScreen').classList.remove('show');
+    document.querySelectorAll('.sky-lantern').forEach(el => el.remove());
+}
+
+/* فتح الذكريات */
+
+function openMemory(title, text) {
+
+    document.getElementById("messageTitle").textContent = title;
+
+    document.getElementById("messageText").textContent = text;
+
+    document.getElementById("message").classList.add("show");
+
+}
+
+
+/* إغلاق الذكريات */
+
+function openHeartLetter() {
+    const card = document.querySelector("#message .message-card");
+    document.getElementById("messageTitle").textContent = "💌 رسالة من القلب لتوتا";
+    document.getElementById("messageText").textContent =
+        "عارفة يا توتا، وسط كل الهزار والرخامة والخناقات الصغيرة اللي بينا، في حاجة يمكن أنا مش بقولها كتير...\n\n" +
+        "إن وجودك في حياتي من الحاجات اللطيفة اللي أنا بجد مبسوط بيها.\n\n" +
+        "يمكن إحنا بنقضي وقتنا في تريقة وضحك ومواقف ملهاش أي معنى، ويمكن ساعات بتبصيلي بقرف لدرجة إني بشك إنك تعرفيني أصلًا 😂😭\n\n" +
+        "بس الحقيقة إن كل موقف صغير من دول بقى ذكرى بحب أفتكرها.\n\n" +
+        "أنا مش عارف إذا كنتِ واخدة بالك ولا لأ، بس إنتِ شخص وجوده بيفرق، وضحكتك بتفرق، وحتى تفاصيلك الصغيرة اللي ممكن إنتِ متاخديش بالك منها بتفضل في الذاكرة.\n\n" +
+        "وعايزك تعرفي إن مهما الأيام اتغيرت أو انشغلنا، هيفضل ليكي مكانة حلوة عندي، وهفضل أتمنى أشوفك مبسوطة وناجحة وبتحققي كل اللي نفسك فيه.\n\n" +
+        "شكرًا إنك إنتِ... بكل تفاصيلك، حتى الرخامة اللي فيكي. 😂❤️\n\n" +
+        "من شخص يمكن بيحب يرخم عليكي أكتر ما بيحب يعترف إنه بيقدّرك. ❤️";
+    card.classList.add("letter-mode");
+    document.getElementById("message").classList.add("show");
+}
+
+function closeMemory() {
+    document.getElementById("message").classList.remove("show");
+    document.querySelector("#message .message-card").classList.remove("letter-mode");
+}
+
+
+/* نظام المنبه */
+
+let alarmCount = 1;
+let alarmStage = "calls";
+
+
+function startAlarm() {
+
+    alarmCount = 1;
+    alarmStage = "calls";
+
+    document.getElementById("alarmScreen").classList.add("show");
+
+    document.getElementById("alarmIcon").textContent = "📞";
+
+    document.getElementById("alarmTitle").textContent = "مكالمة واردة";
+
+    document.getElementById("alarmNumber").textContent = "CALL 1";
+
+    document.getElementById("alarmText").textContent =
+        "يا توتاااا ❤️\nقومي بقى!\nأنا برن عليكي 😂";
+
+    document.getElementById("alarmButton").textContent =
+        "لسه نايمة 😴";
+
+}
+
+
+function nextAlarm() {
+
+    if (alarmStage === "calls") {
+
+        alarmCount++;
+
+        if (alarmCount <= 5) {
+
+            document.getElementById("alarmNumber").textContent =
+                "CALL " + alarmCount;
+
+            document.getElementById("alarmText").textContent =
+                "يا توتاااا 😂\nكل ده ومصحتيش؟!\nطب جربي تصحي المرة دي ❤️";
+
+        } else {
+
+            alarmCount = 60;
+
+            document.getElementById("alarmIcon").textContent = "🚨";
+
+            document.getElementById("alarmTitle").textContent =
+                "يا نهار أبيض! 😂";
+
+            document.getElementById("alarmNumber").textContent =
+                "CALL NUMBER 60";
+
+            document.getElementById("alarmText").textContent =
+                "يا توتااااا 😂😂\n" +
+                "كل ده ومصحتيش؟!\n" +
+                "إحنا وصلنا للمكالمة رقم 60 ولسه نايمة؟!\n" +
+                "ده إحنا مش محتاجين منبه تاني، إحنا محتاجين المطافي تيجي تصحيكي 🚒\n" +
+                "نومك تقيل لدرجة إن المنبه نفسه فقد الأمل فيكي 😭❤️";
+
+            document.getElementById("alarmButton").textContent =
+                "🚒 اتصل بالمطافي";
+
+            alarmStage = "fire";
+
+        }
+
+    } else if (alarmStage === "fire") {
+
+        alarmStage = "final";
+
+        document.getElementById("alarmIcon").textContent = "🚒";
+
+        document.getElementById("alarmTitle").textContent =
+            "المطافي وصلت 😂";
+
+        document.getElementById("alarmNumber").textContent =
+            "MISSION: WAKE TOTA";document.getElementById("alarmText").textContent =
+            "يا توتا، أنا مش هزهق منك 😂❤️\n" +
+            "وهفضل أرن وأرن وأرن!\n" +
+            "ومش هسيبك غير لما تصحي!\n" +
+            "اعتبري إن دي مش آخر مكالمة، دي مجرد بداية الحرب بيني وبين نومك 😂❤️📞";
+
+        document.getElementById("alarmButton").textContent =
+            "نرجع للأوضة 💜";
+
+    } else {
+
+        document.getElementById("alarmScreen").classList.remove("show");
+
+    }
+
+}
+/* شاتات توتا 😂❤️ */
+
+const chats = [
+
+    [
+        { type: "her", text: "يلعن شكلك 😂" },
+        { type: "me", text: "أنا مااااالي 😭" },
+        { type: "her", text: "سوري ميرا 😂" }
+    ],
+
+    [
+        { type: "me", text: "توتا القمورة العسولة أكتر واحدة بعزها وبحبها ❤️" },
+        { type: "her", text: "ربنا يخليك ويسترك 😂❤️" }
+    ],
+
+    [
+        { type: "me", text: "تصبحي على خير يا ماي بيستي ❤️" },
+        { type: "her", text: "وانت من أهله يا ماي قرفي 😂" }
+    ],
+
+    [
+        { type: "me", text: "ميرسي ❤️" },
+        { type: "her", text: "ششششششششششش 😂" }
+    ],
+
+    [
+        { type: "her", text: "مش بطيقك، ورخم ومستفز 🙄" },
+        { type: "me", text: "عارف 😂❤️" }
+    ],
+
+    [
+        { type: "me", text: "مالك؟" },
+        { type: "her", text: "مفيش." },
+        { type: "me", text: "بليز قولي، ونفك عن بعض ❤️" },
+        { type: "her", text: "😭😭🥺😭" },
+        { type: "me", text: "يلا نفك ونضحك بقى 😂❤️" }
+    ]
+
+];
+
+let currentChat = 0;
+
+
+function openPhone() {
+
+    currentChat = 0;
+
+    document.getElementById("phoneScreen").classList.add("show");
+
+    showChat();
+
+}
+
+
+function showChat() {
+
+    const chatArea = document.getElementById("chatArea");
+
+    chatArea.innerHTML = `
+        <div class="chat-date">Today 💜</div>
+    `;
+
+    chats[currentChat].forEach(function(message, index) {
+
+        const bubble = document.createElement("div");
+
+        bubble.className = "chat-message " + message.type;
+
+        const text = document.createElement("span");
+        text.textContent = message.text;
+
+        const time = document.createElement("span");
+        time.className = "chat-time";
+        time.textContent = "12:0" + (index + 1);
+
+        bubble.appendChild(text);
+        bubble.appendChild(time);
+
+        chatArea.appendChild(bubble);
+
+    });
+
+    const nextButton = document.getElementById("chatNext");
+
+    if (currentChat === chats.length - 1) {
+
+        nextButton.textContent = "خلصت الفضايح 😂";
+
+    } else {
+
+        nextButton.textContent = "اقلب الشات 💬";
+
+    }
+
+}
+
+
+function nextChat() {
+
+    if (currentChat < chats.length - 1) {
+
+        currentChat++;
+
+        showChat();
+
+    } else {
+
+        closePhone();
+
+    }
+
+}
+
+
+function closePhone() {
+
+    document.getElementById("phoneScreen").classList.remove("show");
+
+}
+</script>
+
+</body>
+</html>
